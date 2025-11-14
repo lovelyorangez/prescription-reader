@@ -1,0 +1,12 @@
+# Secret Keys
+.env
+gcp_key.json
+
+# Python
+__pycache__/
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
